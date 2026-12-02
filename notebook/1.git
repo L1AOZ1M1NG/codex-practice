@@ -1,0 +1,12 @@
+python3 -B -m unittest -v
+
+git status 
+
+git add 文件名
+
+git diff --cached
+
+git commit -m ""
+
+
+git push
