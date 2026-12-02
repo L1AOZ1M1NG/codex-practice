@@ -22,7 +22,7 @@ def get_average():
 
 
 def get_top_student():
-    return min(students, key=lambda student: student["score"])
+    return max(students, key=lambda student: student["score"])
 
 
 def get_passed_students():
