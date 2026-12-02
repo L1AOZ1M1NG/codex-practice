@@ -1,4 +1,12 @@
+1.初始化仓库
+git config --global user.name "用户名"
+git config --global user.email "邮箱"
+git config --global --list
+git init 
+
+2.启用unittest来测试
 python3 -B -m unittest -v
+#-B表示不缓存模块 -m指定模块 -v 显式
 
 git status 
 
