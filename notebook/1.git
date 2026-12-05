@@ -56,5 +56,7 @@ git checkout main
 git merge dev 
 #此时main就会指向dev所在commit
 
+16.删除分支
+git branch -d dev
 
 
