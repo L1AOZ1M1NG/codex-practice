@@ -44,4 +44,17 @@ git fetch origin
 
 12.恢复某个版本的文件
 git checkout COMMIT-ID -- 文件名字
- 
+
+13.创建分支(结点)
+git branch dev 
+
+14.切换分支
+git checkout dev 
+
+15.合并分支
+git checkout main 
+git merge dev 
+#此时main就会指向dev所在commit
+
+
+
