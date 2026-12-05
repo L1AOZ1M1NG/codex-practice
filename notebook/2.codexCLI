@@ -52,6 +52,10 @@ CLI 斜杠命令
 /init
 #这个文件解决项目的规范问题
 
+/plan 进入计划模式生成计划 不可写
+shift + tab
+
+
 6.Skills将经常执行的任务封装成可以复用的工作流程
 
 7.MCPModel Context Protocol
