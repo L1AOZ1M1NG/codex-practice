@@ -25,6 +25,11 @@ def get_top_student():
     return max(students, key=lambda student: student["score"])
 
 
+def get_ranked_students():
+    """Return students in descending score order, preserving ties."""
+    return sorted(students, key=lambda student: student["score"], reverse=True)
+
+
 def get_passed_students():
     return [
         student for student in students
@@ -49,6 +54,10 @@ def main():
     print("最高分学生：", get_top_student())
     print("及格学生：", get_passed_students())
     print("按姓名查找 Emma：", find_student("Emma"))
+
+    print("\n成绩排名：")
+    for student in get_ranked_students():
+        print(f'{student["name"]}: {student["score"]}')
 
 
 if __name__ == "__main__":

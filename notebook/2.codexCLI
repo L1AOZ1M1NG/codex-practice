@@ -1,0 +1,63 @@
+1.进入codex
+codex 
+
+2.查找对话历史
+codex resume 
+
+--last 最近一次 
+
+3.非交互式执行命令 (自动化任务)
+codex exec "分析main.py的代码结构不要修改代码"
+
+4.查看codex配置问题 比如连接超时
+codex doctor 
+
+5.指定codex工作目录
+codex -C 目录名字
+
+6.沙盒策略（权限）
+工作区只读 -s read-only
+工作区可写 -s workspace-write
+#上面对于工作区域外只读
+可以修改其他未授权目录 -s danger-full-access
+
+
+7.approval 要求权限 比如下载一个模组
+能商量-a on-request
+问都别问-a never
+
+8.常用权限
+codex -s workspace-write -a on-request 
+
+9.添加额外的目录
+codex -C ~/AGENTSTUDY --add-dir ~/NEWDIR
+
+10.修改codex配置文件
+vim ~/.codex/config.toml
+
+CLI 斜杠命令
+1.查看状态
+/status 
+
+2.修改权限
+/permissions
+
+3.AI审查代码
+/review
+
+4.压缩context体积
+/compact
+
+5.初始化AGENTS.md
+/init
+#这个文件解决项目的规范问题
+
+6.Skills将经常执行的任务封装成可以复用的工作流程
+
+7.MCPModel Context Protocol
+#接入外部工具
+
+8.上下文管理
+
+9.高阶工程工作流
+
