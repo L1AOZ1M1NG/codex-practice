@@ -19,6 +19,8 @@ git diff
 
 git diff --cached
 
+git diff 提交ID1 提交ID2 -- 对比的文件名字
+
 
 
 6.本地仓库提交
@@ -28,7 +30,8 @@ git commit -m ""
 git push
 
 8.查看git commit ID 
-git log --oneline
+git log --oneline 
+
 
 9.分支是一个指向任意提交的指针 
 main就是一个分支每次commit main就指向最新节点
@@ -38,3 +41,7 @@ git branch
 
 11.获取远程仓库更新
 git fetch origin
+
+12.恢复某个版本的文件
+git checkout COMMIT-ID -- 文件名字
+ 
