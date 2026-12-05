@@ -8,13 +8,33 @@ git init
 python3 -B -m unittest -v
 #-B表示不缓存模块 -m指定模块 -v 显式
 
+3.查看修改了哪个文件
 git status 
 
+4.暂存区添加文件
 git add 文件名
+
+5.查看文件哪里被改了
+git diff 
 
 git diff --cached
 
+
+
+6.本地仓库提交
 git commit -m ""
 
-
+7.远程仓库提交
 git push
+
+8.查看git commit ID 
+git log --oneline
+
+9.分支是一个指向任意提交的指针 
+main就是一个分支每次commit main就指向最新节点
+
+10.查看本地branch
+git branch
+
+11.获取远程仓库更新
+git fetch origin
