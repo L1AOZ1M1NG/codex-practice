@@ -16,7 +16,7 @@
 - 不要修改与当前任务无关的代码。
 # Run Commands
 
-- 启动项目：`python3 main.py`
+- 启动项目：`python3 student_grades/main.py`
 - 运行测试：`python3 -B -m unittest -v`
 
 # Testing Rules
