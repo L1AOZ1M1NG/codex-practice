@@ -1,27 +1,39 @@
-# Repository Guidelines
 
-## Project Structure
+# Project Overview
 
-- `main.py` contains a small student grade management program. It stores student records in memory as dictionaries with `name` and `score` fields. The `main()` function demonstrates the operations and prints results in Chinese.
-- `test_main.py` contains the unit tests for the grade management functions.
-- `notebook/` contains study notes. Put note updates there, following the existing numbered filenames such as `notebook/1.git`.
+本项目是一个使用 Python 编写的学生成绩管理系统，
+主要用于学习 Coding Agent 和软件工程开发流程。
 
-## Run and Test
+# Mandatory Skill Usage
 
-Run these commands from the repository root. The project uses the Python 3 standard library and requires no build step.
+- 修改业务代码后，必须调用 $code-verification。
 
-- `python3 -B main.py` runs the demo. Use it to check changes to console output.
-- `python3 -B -m unittest -v` discovers and runs the unit tests.
-- `python3 -B -m unittest -v test_main.FindStudentTests` runs only the student lookup tests.
+# Coding Rules
 
-## Coding Style
+- 使用 Python 编写业务代码。
+- 函数名和变量名使用 snake_case。
+- 优先使用 Python 标准库。
+- 不要修改与当前任务无关的代码。
+# Run Commands
 
-Use four spaces for indentation and `snake_case` for functions and variables, as in `find_student`. Keep calculations and lookups in functions that return values, with demo output in `main()` or its display helpers. Retain the `if __name__ == "__main__"` guard so tests can import the module without running the demo.
+- 启动项目：`python3 main.py`
+- 运行测试：`python3 -B -m unittest -v`
 
-## Testing Guidelines
+# Testing Rules
 
-Use `unittest.TestCase` and descriptive `test_*` method names. Use `unittest.mock.patch.object` to replace `main.students` with a fresh list when testing functions that depend on student data. Cover the behavior you change and relevant edge cases, such as duplicate names for lookup or tied scores for ranking. Run the full suite before opening a pull request.
+- 使用 unittest 编写单元测试。
+- 新增功能时需要编写对应的测试。
+- 如实报告测试结果。
+- 单元测试严禁发送真实网络请求。
+- 涉及外部 API 的测试必须使用 Mock 模拟响应。
+- 单元测试不得依赖外部服务的可用性。
 
-## Commits and Pull Requests
+# Git Rules
 
-Write a short commit subject that identifies the change. Recent history includes descriptive Chinese subjects and the `feat:` prefix for the initial implementation. In a pull request, summarize the behavior or notes changed, report the tests you ran, and link a related issue when one exists. Include sample console output when it helps reviewers verify a visible change.
+- 未经用户允许，不得执行 git commit。
+- 未经用户允许，不得执行 git push。
+
+# Communication
+
+- 使用中文与用户交流。
+- 完成任务后说明修改了哪些文件及其原因。

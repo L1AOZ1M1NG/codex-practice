@@ -1,0 +1,37 @@
+1.SKILL.md
+调用工具的SOP
+比如你自定义一个生成日志的SOP
+
+
+2.skill的目录结构
+.agents/skills/skill名字/SKILL.md
+
+3.description要尽量写的更详细
+1.这个skill是干什么的
+2.什么时候要触发它（哪些改变，代码写完之后）
+3.触发的范围，不是每轮chat都触发
+适用于实质性的代码改变
+when scope workflow output
+
+
+4.skill常见划分
+code-change-verification 验证代码变更
+docs-sync	检查文档与代码是否一致
+examples-auto-run	自动运行项目示例
+final-release-review	发布前审查
+implementation-strategy	实现方案与兼容性分析
+openai-knowledge	查询最新官方文档
+pr-draft-summary	生成 PR 草稿
+test-coverage-improver	改善测试覆盖
+
+5.skill的调用 
+写在AGENT.md强制调用
+## Mandatory Skill Usage
+
+- 修改业务代码后，必须调用 $code-verification。
+- 涉及 API 设计变更时，先调用 $implementation-strategy。
+- 完成实质性代码修改后，调用 $dev-log。
+
+6.把机械的工作放进scripts/的脚本
+确定性的、重复性的 Shell 操作应该交给脚本，
+而需要理解上下文的工作交给模型。

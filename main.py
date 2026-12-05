@@ -16,6 +16,22 @@ def find_student(name):
     return next((student for student in students if student["name"] == name), None)
 
 
+def update_student_score(name, score):
+    """Update and return the first exact name match, or return None."""
+    student = find_student(name)
+    if student is not None:
+        student["score"] = score
+    return student
+
+
+def delete_student(name):
+    """Remove and return the first student with this exact name, or None."""
+    for index, student in enumerate(students):
+        if student["name"] == name:
+            return students.pop(index)
+    return None
+
+
 def get_average():
     total = sum(student["score"] for student in students)
     return total / len(students)
@@ -46,6 +62,7 @@ def main():
     print("===== 学生成绩管理系统 =====")
 
     add_student("Emma", 88)
+    print("更新 Emma 的成绩：", update_student_score("Emma", 90))
 
     print("\n所有学生：")
     show_students()
